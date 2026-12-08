@@ -5,6 +5,6 @@ function insert_Row() {
 	let cell1 = row.insertCell(0);
 	let cell2 = row.insertCell(1);
 
-	cell1.innerHTML = "New Cell";
+	cell1.innerHTML = "New Cell1";
 	cell2.innerHTML = "New Cell2";
 }
